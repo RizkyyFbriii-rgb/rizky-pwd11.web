@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+#kertas {
+    width: 820px;
+    margin: 40px auto;
+    padding: 10px 10px;
+}
+
+/* ===================== HEADER ===================== */
+#header {
+    position: relative;
+    width: 100%;
+    height: 110px;
+}
+
+#logo {
+    position: absolute;
+    left: 10px;
+    top: 5px;
+}
+
+#logo img {
+    width: 95px;
+}
+
+#judul-kampus {
+    width: 100%;
+    text-align: center;
+    font-family: "Times New Roman";
+    font-size: 17px;
+    line-height: 1.25;
+    margin-top: 5px;
+}
+
+/* ===================== GARIS ===================== */
+#garis {
+    width: 98%;
+    height: 2px;
+    background: #001A66;
+    margin: 10px auto 20px auto;
+}
+
+/* ===================== JUDUL FORM ===================== */
+#judul-form {
+    width: 100%;
+    text-align: center;
+    font-family: "Times New Roman";
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* ===================== FORM ===================== */
+.row {
+    margin: 12px 0;
+}
+
+.label {
+    font-size: 14px;
+    width: 160px;
+    display: inline-block;
+    padding-left: 20px;
+}
+
+.dots {
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+}
+
+input[type="text"], input[type="date"] {
+    width: 300px;
+    height: 23px;
+    border: 1px solid #909090;
+    padding-left: 4px;
+}
+
+textarea {
+    width: 410px;
+    height: 85px;
+    border: 1px solid #909090;
+    resize: none;
+    vertical-align: top;
+}
+
+/* ===================== BUTTON ===================== */
+#btn-area {
+    margin-top: 20px;
+    padding-left: 200px;
+}
+
+.btn {
+    width: 80px;
+    height: 28px;
+    background: #e8e8e8;
+    border: 1px solid #999;
+    margin-right: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
